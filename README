@@ -15,7 +15,7 @@
 - 単純な印刷作業の時間を大幅に削減
 
 ⬇ ダウンロード（最新版）  
-https://github.com/sshstg103-sudo/PdfBatchPrint/releases/latest
+https://github.com/sshstg103-sudo/PdfBatchPrint/releases
 
 ---
 
@@ -26,23 +26,43 @@ https://github.com/sshstg103-sudo/PdfBatchPrint/releases/latest
 - 起動時にウィンドウ配置を自動調整
 
 ⬇ ダウンロード（最新版）  
-https://github.com/sshstg103-sudo/WinPosFixer/releases/latest
+https://github.com/sshstg103-sudo/WinPosFixer/releases
 
 ---
 
-## 📱 Android アプリ（準備中）
+## 📱 Android アプリ
 
-### 📱 （アプリ名）
-**一言キャッチコピー（何ができるアプリ？）**
-
-- 主な機能1
-- 主な機能2
-
-⬇ ダウンロード  
-Google Play：〇〇〇  
-GitHub：〇〇〇（apk配布がある場合）
+### 📱 LinkLauncher
+Android向けの簡易ランチャーアプリです。
+よく使うアプリのショートカットやサイトURLを登録したタイル状の一覧からすぐに起動できます。
 
 ---
+
+## ✅ 主な機能
+- タイル１つに１つのショートカットを登録
+- ワンタップで即起動
+- タイルをお好みの色に変更できる
+- タイル数を追加・削除可能
+
+---
+
+## ⬇ ダウンロード（最新APK）
+https://github.com/sshstg103-sudo/LinkLauncher/releases
+
+---
+
+## 📱 インストール方法
+
+1. APKをダウンロード
+2. 端末のファイルマネージャー等でAPKを開く
+3. 不明なアプリの**許可をオン**にする
+4. インストール
+
+---
+
+## ⚠ 注意
+Google Play経由ではないため、  
+初回インストール時に警告が表示されます。
 
 ## ✅ 動作環境
 - Windows 10 / 11
